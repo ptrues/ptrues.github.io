@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-16T00:02:06Z",
- "checked_at": "2026-12-16T00:02:06Z",
- "total_items": 180,
- "unique": 180,
+ "fetched_at": "2026-12-16T15:06:04Z",
+ "checked_at": "2026-12-16T15:06:04Z",
+ "total_items": 178,
+ "unique": 177,
  "complete": true,
  "error": null,
- "within_800m": 137
+ "within_800m": 133
 }
