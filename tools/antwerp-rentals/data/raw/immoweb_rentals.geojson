@@ -27,7 +27,7 @@
     "eur_per_m2": 3.9,
     "agency": "PRIVATE",
     "flag": "new",
-    "updated": "2026-12-23T19:13:06.272Z",
+    "updated": "2026-12-23T19:15:49.017Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/f9cee4fd-9e13-4772-a3e8-a5d0877205ba/100x100/0ed03667c0f92bda4d2974ff5d4d36bf.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/f9cee4fd-9e13-4772-a3e8-a5d0877205ba/736x736/0ed03667c0f92bda4d2974ff5d4d36bf.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/f9cee4fd-9e13-4772-a3e8-a5d0877205ba/736x736/0ed03667c0f92bda4d2974ff5d4d36bf.jpg|https://media-resize.immowebstatic.be/classifieds/f9cee4fd-9e13-4772-a3e8-a5d0877205ba/736x736/7277307f19e70b1c8d32e20892e105e6.jpg|https://media-resize.immowebstatic.be/classifieds/f9cee4fd-9e13-4772-a3e8-a5d0877205ba/736x736/2b40be568a9094d6da88cac4cb3d1b77.jpg|https://media-resize.immowebstatic.be/classifieds/f9cee4fd-9e13-4772-a3e8-a5d0877205ba/736x736/43c2b92f3c625082da4d43e3f6c43a43.jpg",
@@ -291,7 +291,7 @@
     "eur_per_m2": 8.6,
     "agency": "Onid Real Estate",
     "flag": "new",
-    "updated": "2026-12-23T19:04:13.651Z",
+    "updated": "2026-12-24T19:02:49.154Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/30a771bc-37e1-4237-89ef-cbe18b7d6dbb/100x100/3277b8772eb092eb0fc2b693c587542e.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/30a771bc-37e1-4237-89ef-cbe18b7d6dbb/736x736/3277b8772eb092eb0fc2b693c587542e.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/30a771bc-37e1-4237-89ef-cbe18b7d6dbb/736x736/3277b8772eb092eb0fc2b693c587542e.jpg|https://media-resize.immowebstatic.be/classifieds/30a771bc-37e1-4237-89ef-cbe18b7d6dbb/736x736/e1d7f05cb412e2a1c3559af6b183586b.jpg|https://media-resize.immowebstatic.be/classifieds/30a771bc-37e1-4237-89ef-cbe18b7d6dbb/736x736/83b00342d47d8894fb4c26a35289f51e.jpg|https://media-resize.immowebstatic.be/classifieds/30a771bc-37e1-4237-89ef-cbe18b7d6dbb/736x736/a6c91c1f4b2218a304e50d68660a4c4a.jpg",
@@ -488,7 +488,7 @@
     "total_eur": 900,
     "eur_per_m2": null,
     "agency": "PRIVATE",
-    "flag": "new",
+    "flag": null,
     "updated": "2026-12-09T11:25:33.837Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/8e981715-d5e4-48f8-9ae0-8c0395f470ac/100x100/fc10ad2f12a3627bf058bf843d66256c.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/8e981715-d5e4-48f8-9ae0-8c0395f470ac/736x736/fc10ad2f12a3627bf058bf843d66256c.jpg",
@@ -522,7 +522,7 @@
     "eur_per_m2": 10.5,
     "agency": "Habicom Wilrijk",
     "flag": "new",
-    "updated": "2026-12-24T03:40:47.587Z",
+    "updated": "2026-12-25T03:37:49.909Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/7b181031-7e96-43e6-bcbd-5274b3954205/100x100/827a498c73645a45670bfe3c492c0a20.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/7b181031-7e96-43e6-bcbd-5274b3954205/736x736/827a498c73645a45670bfe3c492c0a20.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/7b181031-7e96-43e6-bcbd-5274b3954205/736x736/827a498c73645a45670bfe3c492c0a20.jpg|https://media-resize.immowebstatic.be/classifieds/7b181031-7e96-43e6-bcbd-5274b3954205/736x736/c3c92798c8d5ed2ac72fd1c11d9d5e04.jpg|https://media-resize.immowebstatic.be/classifieds/7b181031-7e96-43e6-bcbd-5274b3954205/736x736/401ab43742aa1966540358346638fbbe.jpg|https://media-resize.immowebstatic.be/classifieds/7b181031-7e96-43e6-bcbd-5274b3954205/736x736/94ffea2071add9b61cf84b80b854003b.jpg",
@@ -720,7 +720,7 @@
     "eur_per_m2": 13.8,
     "agency": "Rochtus Vastgoed",
     "flag": "under_option",
-    "updated": "2026-12-23T11:00:11.820Z",
+    "updated": "2026-12-24T19:31:13.696Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/fe628ed9-45a8-4ecc-ab63-37c6fd5d6772/100x100/ac1df34ddc23193543b770d9fd147c99.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/fe628ed9-45a8-4ecc-ab63-37c6fd5d6772/736x736/ac1df34ddc23193543b770d9fd147c99.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/fe628ed9-45a8-4ecc-ab63-37c6fd5d6772/736x736/ac1df34ddc23193543b770d9fd147c99.jpg|https://media-resize.immowebstatic.be/classifieds/fe628ed9-45a8-4ecc-ab63-37c6fd5d6772/736x736/2e2da253a41f0e638d32837b16f3cb5c.jpg|https://media-resize.immowebstatic.be/classifieds/fe628ed9-45a8-4ecc-ab63-37c6fd5d6772/736x736/b36bd7567dc8c41ae7ee3e40a809d92d.jpg|https://media-resize.immowebstatic.be/classifieds/fe628ed9-45a8-4ecc-ab63-37c6fd5d6772/736x736/0adba4ae616732bb43d6d3a0e62f7090.jpg",
@@ -752,8 +752,8 @@
     "total_eur": 1035,
     "eur_per_m2": null,
     "agency": "Coprimmo Immobiliën",
-    "flag": "new",
-    "updated": "2026-12-23T02:15:38.774Z",
+    "flag": null,
+    "updated": "2026-12-23T18:14:16.512Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/c7484bde-4709-4dd3-b074-c817f75edd7f/100x100/188338225113df37cdeba8d70d8cdcb5.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/c7484bde-4709-4dd3-b074-c817f75edd7f/736x736/188338225113df37cdeba8d70d8cdcb5.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/c7484bde-4709-4dd3-b074-c817f75edd7f/736x736/188338225113df37cdeba8d70d8cdcb5.jpg|https://media-resize.immowebstatic.be/classifieds/c7484bde-4709-4dd3-b074-c817f75edd7f/736x736/bbd26682c17a06812caef27eae2118b3.jpg|https://media-resize.immowebstatic.be/classifieds/c7484bde-4709-4dd3-b074-c817f75edd7f/736x736/9b9ed8412269015ce72e2ff63d8c9bdf.jpg|https://media-resize.immowebstatic.be/classifieds/c7484bde-4709-4dd3-b074-c817f75edd7f/736x736/63f7074b9a8f0dde2ea0f033983b1bca.jpg",
@@ -885,10 +885,10 @@
     "eur_per_m2": null,
     "agency": "PRIVATE",
     "flag": "new",
-    "updated": "2026-12-24T10:57:21.209Z",
-    "image": "https://media-resize.immowebstatic.be/classifieds/da9a8fdb-68cd-48f9-9af5-3bfb23b260e7/100x100/6e4f8359d11799da8a2556b67dcce52a.heic",
-    "image_large": "https://media-resize.immowebstatic.be/classifieds/da9a8fdb-68cd-48f9-9af5-3bfb23b260e7/736x736/6e4f8359d11799da8a2556b67dcce52a.heic",
-    "photos": "https://media-resize.immowebstatic.be/classifieds/da9a8fdb-68cd-48f9-9af5-3bfb23b260e7/736x736/6e4f8359d11799da8a2556b67dcce52a.heic|https://media-resize.immowebstatic.be/classifieds/da9a8fdb-68cd-48f9-9af5-3bfb23b260e7/736x736/e48e8ba17e6f7a9a6df6ce1d48453497.heic|https://media-resize.immowebstatic.be/classifieds/da9a8fdb-68cd-48f9-9af5-3bfb23b260e7/736x736/ae0a8ee7ff50576bdee424336fabdc9e.heic|https://media-resize.immowebstatic.be/classifieds/da9a8fdb-68cd-48f9-9af5-3bfb23b260e7/736x736/071852d0c39b20e8a8f6d038b8275c86.heic",
+    "updated": "2026-12-24T17:38:54.751Z",
+    "image": "https://media-resize.immowebstatic.be/classifieds/da9a8fdb-68cd-48f9-9af5-3bfb23b260e7/100x100/e80f19e27a32106e7799086dc5a0be97.heic",
+    "image_large": "https://media-resize.immowebstatic.be/classifieds/da9a8fdb-68cd-48f9-9af5-3bfb23b260e7/736x736/e80f19e27a32106e7799086dc5a0be97.heic",
+    "photos": "https://media-resize.immowebstatic.be/classifieds/da9a8fdb-68cd-48f9-9af5-3bfb23b260e7/736x736/e80f19e27a32106e7799086dc5a0be97.heic|https://media-resize.immowebstatic.be/classifieds/da9a8fdb-68cd-48f9-9af5-3bfb23b260e7/736x736/e54074ef087e3cb6cc1c3d26f2132cac.heic|https://media-resize.immowebstatic.be/classifieds/da9a8fdb-68cd-48f9-9af5-3bfb23b260e7/736x736/b9899bba968172a55f82aa9c93608a6c.heic|https://media-resize.immowebstatic.be/classifieds/da9a8fdb-68cd-48f9-9af5-3bfb23b260e7/736x736/e48e8ba17e6f7a9a6df6ce1d48453497.heic",
     "url": "https://www.immoweb.be/en/classified/22082958"
    }
   },
@@ -918,7 +918,7 @@
     "eur_per_m2": 10.2,
     "agency": "Onid Real Estate",
     "flag": "new",
-    "updated": "2026-12-23T19:04:13.532Z",
+    "updated": "2026-12-24T19:02:48.844Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/f5168d2d-28c9-4c63-8912-feab07a7cd32/100x100/9e87a442787598b893f211091f92b060.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/f5168d2d-28c9-4c63-8912-feab07a7cd32/736x736/9e87a442787598b893f211091f92b060.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/f5168d2d-28c9-4c63-8912-feab07a7cd32/736x736/9e87a442787598b893f211091f92b060.jpg|https://media-resize.immowebstatic.be/classifieds/f5168d2d-28c9-4c63-8912-feab07a7cd32/736x736/5fa0b45098ad7a794880547697ebf140.jpg|https://media-resize.immowebstatic.be/classifieds/f5168d2d-28c9-4c63-8912-feab07a7cd32/736x736/77e6ec5916d07f7f09bcf1a2a9c49740.jpg|https://media-resize.immowebstatic.be/classifieds/f5168d2d-28c9-4c63-8912-feab07a7cd32/736x736/b2268a724a99308896ced3ba073d7a1d.jpg",
@@ -1128,15 +1128,15 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.450436799999999,
-     51.1995215
+     4.450504200000001,
+     51.19950859999999
     ]
    },
    "properties": {
     "id": 22082456,
     "title": null,
     "subtype": "APARTMENT",
-    "street": "Gitschotellei 301",
+    "street": "Gitschotellei 303",
     "postal_code": "2140",
     "locality": "Antwerpen",
     "place": null,
@@ -1149,7 +1149,7 @@
     "eur_per_m2": null,
     "agency": "PRIVATE",
     "flag": "new",
-    "updated": "2026-12-23T18:38:55.029Z",
+    "updated": "2026-12-25T11:08:32.819Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/8c5b8aa4-54b5-4dc8-9402-d89f606f655c/100x100/f93e2a643faed26e4ec752a5d94f703a.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/8c5b8aa4-54b5-4dc8-9402-d89f606f655c/736x736/f93e2a643faed26e4ec752a5d94f703a.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/8c5b8aa4-54b5-4dc8-9402-d89f606f655c/736x736/f93e2a643faed26e4ec752a5d94f703a.jpg|https://media-resize.immowebstatic.be/classifieds/8c5b8aa4-54b5-4dc8-9402-d89f606f655c/736x736/8c017dad7b1346a2eedec5edb31c8de4.jpg|https://media-resize.immowebstatic.be/classifieds/8c5b8aa4-54b5-4dc8-9402-d89f606f655c/736x736/9411780c1d34ab7cb7bd0f9b39bf3be5.jpg|https://media-resize.immowebstatic.be/classifieds/8c5b8aa4-54b5-4dc8-9402-d89f606f655c/736x736/ebae73001d3a5510b657e9db0d325d6f.jpg",
@@ -1181,78 +1181,12 @@
     "total_eur": 1000,
     "eur_per_m2": 10.3,
     "agency": "PRIVATE",
-    "flag": "new",
-    "updated": "2026-12-09T15:14:07.326Z",
+    "flag": null,
+    "updated": "2026-12-25T11:17:59.535Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/b9036be4-13f1-4c7e-9031-4255dc5385b9/100x100/cbbe56d9924105348d0f28b663c6c392.heic",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/b9036be4-13f1-4c7e-9031-4255dc5385b9/736x736/cbbe56d9924105348d0f28b663c6c392.heic",
     "photos": "https://media-resize.immowebstatic.be/classifieds/b9036be4-13f1-4c7e-9031-4255dc5385b9/736x736/cbbe56d9924105348d0f28b663c6c392.heic|https://media-resize.immowebstatic.be/classifieds/b9036be4-13f1-4c7e-9031-4255dc5385b9/736x736/6a69541f0f08801518563b6e33a7d941.heic|https://media-resize.immowebstatic.be/classifieds/b9036be4-13f1-4c7e-9031-4255dc5385b9/736x736/03831642f91ebbc69242fd2fbc2f7a47.jpg|https://media-resize.immowebstatic.be/classifieds/b9036be4-13f1-4c7e-9031-4255dc5385b9/736x736/55fb6a63433be8a323e3e46be0511531.heic",
     "url": "https://www.immoweb.be/en/classified/22054202"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.463153999999999,
-     51.2271943
-    ]
-   },
-   "properties": {
-    "id": 22045507,
-    "title": null,
-    "subtype": "APARTMENT",
-    "street": "Ter Heydelaan 161 box 301",
-    "postal_code": "2100",
-    "locality": "Antwerpen",
-    "place": null,
-    "floor": 3,
-    "bedrooms": 2,
-    "surface_m2": 80,
-    "rent_eur": 925,
-    "costs_eur": 85,
-    "total_eur": 1010,
-    "eur_per_m2": 11.6,
-    "agency": "SanSimmo bv",
-    "flag": null,
-    "updated": "2026-12-06T22:34:01.161Z",
-    "image": "https://media-resize.immowebstatic.be/classifieds/b5dfc937-f493-4e72-8952-356750ca937b/100x100/37a3ff22bc5a88b05453614c85dee0b1.jpg",
-    "image_large": "https://media-resize.immowebstatic.be/classifieds/b5dfc937-f493-4e72-8952-356750ca937b/736x736/37a3ff22bc5a88b05453614c85dee0b1.jpg",
-    "photos": "https://media-resize.immowebstatic.be/classifieds/b5dfc937-f493-4e72-8952-356750ca937b/736x736/37a3ff22bc5a88b05453614c85dee0b1.jpg|https://media-resize.immowebstatic.be/classifieds/b5dfc937-f493-4e72-8952-356750ca937b/736x736/6c392adf9d0ac8d87302bfd643be57ba.jpg|https://media-resize.immowebstatic.be/classifieds/b5dfc937-f493-4e72-8952-356750ca937b/736x736/9b49dad13ea6da4eb6977dec751d67c4.jpg|https://media-resize.immowebstatic.be/classifieds/b5dfc937-f493-4e72-8952-356750ca937b/736x736/80d198e9ff72a96978e1aec15aa45ce5.jpg",
-    "url": "https://www.immoweb.be/en/classified/22045507"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.4327974,
-     51.1773463
-    ]
-   },
-   "properties": {
-    "id": 22048004,
-    "title": null,
-    "subtype": "APARTMENT",
-    "street": "Reeboklaan 4 box gv",
-    "postal_code": "2600",
-    "locality": "Antwerpen",
-    "place": null,
-    "floor": 0,
-    "bedrooms": 2,
-    "surface_m2": 78,
-    "rent_eur": 930,
-    "costs_eur": 45,
-    "total_eur": 975,
-    "eur_per_m2": 11.9,
-    "agency": "PRIVATE",
-    "flag": null,
-    "updated": "2026-12-07T17:20:23.051Z",
-    "image": "https://media-resize.immowebstatic.be/classifieds/214c8ed5-cf50-4d30-aad1-71025284be72/100x100/453b8e36ded543e23fd46f849565f48b.jpg",
-    "image_large": "https://media-resize.immowebstatic.be/classifieds/214c8ed5-cf50-4d30-aad1-71025284be72/736x736/453b8e36ded543e23fd46f849565f48b.jpg",
-    "photos": "https://media-resize.immowebstatic.be/classifieds/214c8ed5-cf50-4d30-aad1-71025284be72/736x736/453b8e36ded543e23fd46f849565f48b.jpg|https://media-resize.immowebstatic.be/classifieds/214c8ed5-cf50-4d30-aad1-71025284be72/736x736/93bc2bf9fd6b0025b85bcad174ad9607.jpg|https://media-resize.immowebstatic.be/classifieds/214c8ed5-cf50-4d30-aad1-71025284be72/736x736/a60af7894b53a4a36769deecaa00cbdc.jpg|https://media-resize.immowebstatic.be/classifieds/214c8ed5-cf50-4d30-aad1-71025284be72/736x736/75bf6c1bf05a796760bead4da67fa9e0.jpg",
-    "url": "https://www.immoweb.be/en/classified/22048004"
    }
   },
   {
@@ -1413,7 +1347,7 @@
     "eur_per_m2": 11.6,
     "agency": "Chase",
     "flag": "new",
-    "updated": "2026-12-24T04:02:56.887Z",
+    "updated": "2026-12-25T04:02:44.835Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/49ab52bc-a554-46f6-bbf2-295cd5939a75/100x100/758fc22b840ea9e0dda6ec3f8cabc327.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/49ab52bc-a554-46f6-bbf2-295cd5939a75/736x736/758fc22b840ea9e0dda6ec3f8cabc327.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/49ab52bc-a554-46f6-bbf2-295cd5939a75/736x736/758fc22b840ea9e0dda6ec3f8cabc327.jpg|https://media-resize.immowebstatic.be/classifieds/49ab52bc-a554-46f6-bbf2-295cd5939a75/736x736/98637c7e26d57304a72903a81a7c8140.jpg|https://media-resize.immowebstatic.be/classifieds/49ab52bc-a554-46f6-bbf2-295cd5939a75/736x736/01743a98ad028b8bc6cb19712cae2adc.jpg|https://media-resize.immowebstatic.be/classifieds/49ab52bc-a554-46f6-bbf2-295cd5939a75/736x736/278776a472b9187627d2b88872490fe7.jpg",
@@ -1445,7 +1379,7 @@
     "total_eur": 1050,
     "eur_per_m2": 11.9,
     "agency": "Coprimmo Immobiliën",
-    "flag": "new",
+    "flag": null,
     "updated": "2026-12-20T02:14:22.924Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/08d6510c-8902-44a5-8004-d78f6ac62dea/100x100/54851675657aa0580889e7e90c68005b.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/08d6510c-8902-44a5-8004-d78f6ac62dea/736x736/54851675657aa0580889e7e90c68005b.jpg",
@@ -1491,39 +1425,6 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.4295003,
-     51.2112511
-    ]
-   },
-   "properties": {
-    "id": 22081081,
-    "title": null,
-    "subtype": "APARTMENT",
-    "street": "Kroonstraat 167 box 401",
-    "postal_code": "2140",
-    "locality": "Antwerpen",
-    "place": null,
-    "floor": 4,
-    "bedrooms": 2,
-    "surface_m2": 72,
-    "rent_eur": 950,
-    "costs_eur": 65,
-    "total_eur": 1015,
-    "eur_per_m2": 13.2,
-    "agency": "PRIVATE",
-    "flag": "new",
-    "updated": "2026-12-22T21:13:13.153Z",
-    "image": "https://media-resize.immowebstatic.be/classifieds/457152d6-6ce4-403f-b8da-8bd7854ff179/100x100/fd733e360943c7ae8ebc84d4e4b30413.jpg",
-    "image_large": "https://media-resize.immowebstatic.be/classifieds/457152d6-6ce4-403f-b8da-8bd7854ff179/736x736/fd733e360943c7ae8ebc84d4e4b30413.jpg",
-    "photos": "https://media-resize.immowebstatic.be/classifieds/457152d6-6ce4-403f-b8da-8bd7854ff179/736x736/fd733e360943c7ae8ebc84d4e4b30413.jpg|https://media-resize.immowebstatic.be/classifieds/457152d6-6ce4-403f-b8da-8bd7854ff179/736x736/1ca56055ec2a3812f164f50a800a63f4.jpg|https://media-resize.immowebstatic.be/classifieds/457152d6-6ce4-403f-b8da-8bd7854ff179/736x736/5c03ec9acd112da6c2eba1c97a392e2d.jpg|https://media-resize.immowebstatic.be/classifieds/457152d6-6ce4-403f-b8da-8bd7854ff179/736x736/8be297903fffb00f7589e0d42e689354.jpg",
-    "url": "https://www.immoweb.be/en/classified/22081081"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
      4.3788301,
      51.1838725
     ]
@@ -1550,6 +1451,39 @@
     "image_large": "https://media-resize.immowebstatic.be/classifieds/266d9cd1-a0fd-4d1c-a97b-40a76980fa0c/736x736/c4d3bcef4c48ba19f01c760f703805de.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/266d9cd1-a0fd-4d1c-a97b-40a76980fa0c/736x736/c4d3bcef4c48ba19f01c760f703805de.jpg|https://media-resize.immowebstatic.be/classifieds/266d9cd1-a0fd-4d1c-a97b-40a76980fa0c/736x736/291ebc4703e89cee32198d8e0b2cf28a.jpg|https://media-resize.immowebstatic.be/classifieds/266d9cd1-a0fd-4d1c-a97b-40a76980fa0c/736x736/30a99932acabda676c2abb1baaacd084.jpg|https://media-resize.immowebstatic.be/classifieds/266d9cd1-a0fd-4d1c-a97b-40a76980fa0c/736x736/544a5e6472555480d75f7a2e648d91bc.jpg",
     "url": "https://www.immoweb.be/en/classified/21981133"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.4295003,
+     51.2112511
+    ]
+   },
+   "properties": {
+    "id": 22081081,
+    "title": null,
+    "subtype": "APARTMENT",
+    "street": "Kroonstraat 167 box 401",
+    "postal_code": "2140",
+    "locality": "Antwerpen",
+    "place": null,
+    "floor": 4,
+    "bedrooms": 2,
+    "surface_m2": 72,
+    "rent_eur": 950,
+    "costs_eur": 65,
+    "total_eur": 1015,
+    "eur_per_m2": 13.2,
+    "agency": "PRIVATE",
+    "flag": "new",
+    "updated": "2026-12-22T21:13:13.153Z",
+    "image": "https://media-resize.immowebstatic.be/classifieds/457152d6-6ce4-403f-b8da-8bd7854ff179/100x100/fd733e360943c7ae8ebc84d4e4b30413.jpg",
+    "image_large": "https://media-resize.immowebstatic.be/classifieds/457152d6-6ce4-403f-b8da-8bd7854ff179/736x736/fd733e360943c7ae8ebc84d4e4b30413.jpg",
+    "photos": "https://media-resize.immowebstatic.be/classifieds/457152d6-6ce4-403f-b8da-8bd7854ff179/736x736/fd733e360943c7ae8ebc84d4e4b30413.jpg|https://media-resize.immowebstatic.be/classifieds/457152d6-6ce4-403f-b8da-8bd7854ff179/736x736/1ca56055ec2a3812f164f50a800a63f4.jpg|https://media-resize.immowebstatic.be/classifieds/457152d6-6ce4-403f-b8da-8bd7854ff179/736x736/5c03ec9acd112da6c2eba1c97a392e2d.jpg|https://media-resize.immowebstatic.be/classifieds/457152d6-6ce4-403f-b8da-8bd7854ff179/736x736/8be297903fffb00f7589e0d42e689354.jpg",
+    "url": "https://www.immoweb.be/en/classified/22081081"
    }
   },
   {
@@ -1842,7 +1776,7 @@
     "eur_per_m2": 12.7,
     "agency": "Accent Vastgoed",
     "flag": null,
-    "updated": "2026-12-23T19:13:20.068Z",
+    "updated": "2026-12-24T19:12:49.214Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/6e1fb49a-f98d-471e-ab70-30472b3eede4/100x100/615eb878e643c2badc5abc2ea5e74660.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/6e1fb49a-f98d-471e-ab70-30472b3eede4/736x736/615eb878e643c2badc5abc2ea5e74660.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/6e1fb49a-f98d-471e-ab70-30472b3eede4/736x736/615eb878e643c2badc5abc2ea5e74660.jpg|https://media-resize.immowebstatic.be/classifieds/6e1fb49a-f98d-471e-ab70-30472b3eede4/736x736/280bce99fc3ea031ef73c807a26466f3.jpg|https://media-resize.immowebstatic.be/classifieds/6e1fb49a-f98d-471e-ab70-30472b3eede4/736x736/42dbeb430b30c477cbef3394804b4769.jpg|https://media-resize.immowebstatic.be/classifieds/6e1fb49a-f98d-471e-ab70-30472b3eede4/736x736/0f71abb1d1e0be14325db61b7d090289.jpg",
@@ -1874,8 +1808,8 @@
     "total_eur": 1000,
     "eur_per_m2": 10.8,
     "agency": "PRIVATE",
-    "flag": null,
-    "updated": "2026-12-17T14:55:18.617Z",
+    "flag": "under_option",
+    "updated": "2026-12-24T13:51:18.902Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/f7175f35-a32d-4903-9047-7320edb575c2/100x100/686d2310bedb56a86c3d5d8371e7a866.png",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/f7175f35-a32d-4903-9047-7320edb575c2/736x736/686d2310bedb56a86c3d5d8371e7a866.png",
     "photos": "https://media-resize.immowebstatic.be/classifieds/f7175f35-a32d-4903-9047-7320edb575c2/736x736/686d2310bedb56a86c3d5d8371e7a866.png|https://media-resize.immowebstatic.be/classifieds/f7175f35-a32d-4903-9047-7320edb575c2/736x736/4e9d0f0e7c9d59faacd24ceb6386eba1.jpg|https://media-resize.immowebstatic.be/classifieds/f7175f35-a32d-4903-9047-7320edb575c2/736x736/c1385048c086048b49169eef4e2b4293.jpg|https://media-resize.immowebstatic.be/classifieds/f7175f35-a32d-4903-9047-7320edb575c2/736x736/1670d5737e92bfa91953336ce8941f2a.jpg",
@@ -2139,7 +2073,7 @@
     "eur_per_m2": 13.4,
     "agency": "Heylen Vastgoed Antwerpen",
     "flag": null,
-    "updated": "2026-12-24T05:22:51.027Z",
+    "updated": "2026-12-24T05:22:52.406Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/598e1ca2-ee5d-475f-a72f-e1506285c758/100x100/f51aeb874b223f08db7243a764782afc.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/598e1ca2-ee5d-475f-a72f-e1506285c758/736x736/f51aeb874b223f08db7243a764782afc.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/598e1ca2-ee5d-475f-a72f-e1506285c758/736x736/f51aeb874b223f08db7243a764782afc.jpg|https://media-resize.immowebstatic.be/classifieds/598e1ca2-ee5d-475f-a72f-e1506285c758/736x736/0f9ee10e3150ff3d27a66579733eab7a.jpg|https://media-resize.immowebstatic.be/classifieds/598e1ca2-ee5d-475f-a72f-e1506285c758/736x736/6a483030a38d3ea28c1904402f6f2258.jpg|https://media-resize.immowebstatic.be/classifieds/598e1ca2-ee5d-475f-a72f-e1506285c758/736x736/2859194de279f9d7169a405d6d481fe8.jpg",
@@ -2238,7 +2172,7 @@
     "eur_per_m2": 11.1,
     "agency": "Goetstouwers Immobiliën",
     "flag": "under_option",
-    "updated": "2026-12-24T03:56:11.645Z",
+    "updated": "2026-12-25T03:53:01.254Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/caa4883d-a91b-432f-a6a0-5dc2879bebc5/100x100/e2831767f6728b8f0669a838fd6b23b8.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/caa4883d-a91b-432f-a6a0-5dc2879bebc5/736x736/e2831767f6728b8f0669a838fd6b23b8.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/caa4883d-a91b-432f-a6a0-5dc2879bebc5/736x736/e2831767f6728b8f0669a838fd6b23b8.jpg|https://media-resize.immowebstatic.be/classifieds/caa4883d-a91b-432f-a6a0-5dc2879bebc5/736x736/d4cbddd278b22fa8405f6fdb7b90c6cb.jpg|https://media-resize.immowebstatic.be/classifieds/caa4883d-a91b-432f-a6a0-5dc2879bebc5/736x736/99ddf0a560045556a91df6d68d754952.jpg|https://media-resize.immowebstatic.be/classifieds/caa4883d-a91b-432f-a6a0-5dc2879bebc5/736x736/72a43e62c75fc8e9d90906d9e09b17ba.jpg",
@@ -2271,7 +2205,7 @@
     "eur_per_m2": 11.6,
     "agency": "Immassur",
     "flag": null,
-    "updated": "2026-12-21T19:11:03.556Z",
+    "updated": "2026-12-24T19:09:12.739Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/b06d6773-630c-4c28-8267-74d5c0622343/100x100/fd93498ad004d6b7cc698ee1a26df07d.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/b06d6773-630c-4c28-8267-74d5c0622343/736x736/fd93498ad004d6b7cc698ee1a26df07d.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/b06d6773-630c-4c28-8267-74d5c0622343/736x736/fd93498ad004d6b7cc698ee1a26df07d.jpg|https://media-resize.immowebstatic.be/classifieds/b06d6773-630c-4c28-8267-74d5c0622343/736x736/046e2f72211da12af85bd7f3c235fedd.jpg|https://media-resize.immowebstatic.be/classifieds/b06d6773-630c-4c28-8267-74d5c0622343/736x736/77a3ac3493c45b201ef1e8d0608fd744.jpg|https://media-resize.immowebstatic.be/classifieds/b06d6773-630c-4c28-8267-74d5c0622343/736x736/f78db102288efc347ef1be7e2b04348d.jpg",
@@ -2832,7 +2766,7 @@
     "eur_per_m2": 10.1,
     "agency": "Coprimmo Immobiliën",
     "flag": null,
-    "updated": "2026-12-23T02:15:31.321Z",
+    "updated": "2026-12-25T02:16:34.234Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/2ea9abd2-ba81-48e4-a80e-487f2da6254d/100x100/c5f126d46797ba23622ad66b7c2593a7.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/2ea9abd2-ba81-48e4-a80e-487f2da6254d/736x736/c5f126d46797ba23622ad66b7c2593a7.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/2ea9abd2-ba81-48e4-a80e-487f2da6254d/736x736/c5f126d46797ba23622ad66b7c2593a7.jpg|https://media-resize.immowebstatic.be/classifieds/2ea9abd2-ba81-48e4-a80e-487f2da6254d/736x736/ca064a8f83274b26aea6be3928bb3d76.jpg|https://media-resize.immowebstatic.be/classifieds/2ea9abd2-ba81-48e4-a80e-487f2da6254d/736x736/a0ecc414664b61b688c619c94024b321.jpg|https://media-resize.immowebstatic.be/classifieds/2ea9abd2-ba81-48e4-a80e-487f2da6254d/736x736/b2b3ac621a78f2ab67c25de0a8d09be3.jpg",
@@ -2931,7 +2865,7 @@
     "eur_per_m2": 12.0,
     "agency": "Heylen Vastgoed Deurne",
     "flag": "new",
-    "updated": "2026-12-24T08:24:38.621Z",
+    "updated": "2026-12-25T04:53:00.423Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/6a08d3be-4573-45f3-b8a7-5720399164ab/100x100/5dfc7957efd5598a62c531d070611b83.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/6a08d3be-4573-45f3-b8a7-5720399164ab/736x736/5dfc7957efd5598a62c531d070611b83.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/6a08d3be-4573-45f3-b8a7-5720399164ab/736x736/5dfc7957efd5598a62c531d070611b83.jpg|https://media-resize.immowebstatic.be/classifieds/6a08d3be-4573-45f3-b8a7-5720399164ab/736x736/b6e12f2d260b90d3219f1e90727410c8.jpg|https://media-resize.immowebstatic.be/classifieds/6a08d3be-4573-45f3-b8a7-5720399164ab/736x736/7a1ca53cc0361c462c66a8f7bb0ee514.jpg|https://media-resize.immowebstatic.be/classifieds/6a08d3be-4573-45f3-b8a7-5720399164ab/736x736/9904dcd5b0ba51452a7090427dc61bda.jpg",
@@ -3030,7 +2964,7 @@
     "eur_per_m2": 10.5,
     "agency": "Onid Real Estate",
     "flag": null,
-    "updated": "2026-12-20T19:10:59.172Z",
+    "updated": "2026-12-24T19:08:10.734Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/b666475f-7afd-4871-9f11-ab5cafce1000/100x100/21086378156f0561ac92f6c49084f5cc.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/b666475f-7afd-4871-9f11-ab5cafce1000/736x736/21086378156f0561ac92f6c49084f5cc.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/b666475f-7afd-4871-9f11-ab5cafce1000/736x736/21086378156f0561ac92f6c49084f5cc.jpg|https://media-resize.immowebstatic.be/classifieds/b666475f-7afd-4871-9f11-ab5cafce1000/736x736/bece6c6480c11dbe7a762534a81994ff.jpg|https://media-resize.immowebstatic.be/classifieds/b666475f-7afd-4871-9f11-ab5cafce1000/736x736/6cf066b8d9b644fcd291e18eba7a24bb.jpg|https://media-resize.immowebstatic.be/classifieds/b666475f-7afd-4871-9f11-ab5cafce1000/736x736/ab2bc7226b0df81a4d654866870debc1.jpg",
@@ -3095,7 +3029,7 @@
     "total_eur": 1090,
     "eur_per_m2": 11.8,
     "agency": "Walls Vastgoedmakelaars",
-    "flag": "new",
+    "flag": null,
     "updated": "2026-12-22T15:15:17.864Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/f59e12f1-dc0c-4101-a43a-6a1a90ca0165/100x100/ad47330611e197cfe07b5a4690ba1759.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/f59e12f1-dc0c-4101-a43a-6a1a90ca0165/736x736/ad47330611e197cfe07b5a4690ba1759.jpg",
@@ -3393,7 +3327,7 @@
     "eur_per_m2": 13.1,
     "agency": "Onid Real Estate",
     "flag": null,
-    "updated": "2026-12-23T19:04:12.545Z",
+    "updated": "2026-12-24T19:02:46.709Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/706c44bb-45cc-44e7-b902-12d7e95d56f0/100x100/ffa472aad703e3a188ffd08b8ac04033.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/706c44bb-45cc-44e7-b902-12d7e95d56f0/736x736/ffa472aad703e3a188ffd08b8ac04033.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/706c44bb-45cc-44e7-b902-12d7e95d56f0/736x736/ffa472aad703e3a188ffd08b8ac04033.jpg|https://media-resize.immowebstatic.be/classifieds/706c44bb-45cc-44e7-b902-12d7e95d56f0/736x736/057b09964bb9acf2f8222a6eb4dbdd94.jpg|https://media-resize.immowebstatic.be/classifieds/706c44bb-45cc-44e7-b902-12d7e95d56f0/736x736/679487bb53eed487f7cb5688e857dd6d.jpg|https://media-resize.immowebstatic.be/classifieds/706c44bb-45cc-44e7-b902-12d7e95d56f0/736x736/6b751232fe067dcde3f0dbb7d6a239ed.jpg",
@@ -4085,8 +4019,8 @@
     "total_eur": 1095,
     "eur_per_m2": 15.2,
     "agency": "Rochtus Vastgoed",
-    "flag": "new",
-    "updated": "2026-12-23T19:30:40.039Z",
+    "flag": null,
+    "updated": "2026-12-24T19:31:14.178Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/2ba70baa-ae91-4e63-8613-d65f133c6652/100x100/48dbf1b68ee93bb9ba9ae8ec89c8c0f9.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/2ba70baa-ae91-4e63-8613-d65f133c6652/736x736/48dbf1b68ee93bb9ba9ae8ec89c8c0f9.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/2ba70baa-ae91-4e63-8613-d65f133c6652/736x736/48dbf1b68ee93bb9ba9ae8ec89c8c0f9.jpg|https://media-resize.immowebstatic.be/classifieds/2ba70baa-ae91-4e63-8613-d65f133c6652/736x736/75740699437b7b98174062abf701a008.jpg|https://media-resize.immowebstatic.be/classifieds/2ba70baa-ae91-4e63-8613-d65f133c6652/736x736/a7487cdcc639fcd9899fdc7bf142a3f8.jpg|https://media-resize.immowebstatic.be/classifieds/2ba70baa-ae91-4e63-8613-d65f133c6652/736x736/671989c5b450add321dec5be44deba0a.jpg",
@@ -4250,7 +4184,7 @@
     "total_eur": 1200,
     "eur_per_m2": 13.8,
     "agency": "TREVI Antwerpen",
-    "flag": "new",
+    "flag": null,
     "updated": "2026-12-15T15:11:49.284Z",
     "image": "https://media-resize.immowebstatic.be/classifieds/6a2663a0-8151-4176-9f9e-3467cb447789/100x100/0bd23850223e3a58c67f24dd6f293845.jpg",
     "image_large": "https://media-resize.immowebstatic.be/classifieds/6a2663a0-8151-4176-9f9e-3467cb447789/736x736/0bd23850223e3a58c67f24dd6f293845.jpg",
@@ -4982,39 +4916,6 @@
     "image_large": "https://media-resize.immowebstatic.be/classifieds/47f3210d-c411-496d-b864-3c9bcbb7809b/736x736/d23a8fadc09a775ba1f8e4bdcbfc81da.jpg",
     "photos": "https://media-resize.immowebstatic.be/classifieds/47f3210d-c411-496d-b864-3c9bcbb7809b/736x736/d23a8fadc09a775ba1f8e4bdcbfc81da.jpg|https://media-resize.immowebstatic.be/classifieds/47f3210d-c411-496d-b864-3c9bcbb7809b/736x736/c468115ab5e06f638e030496176f1716.jpg|https://media-resize.immowebstatic.be/classifieds/47f3210d-c411-496d-b864-3c9bcbb7809b/736x736/b9052fbd8605414be6f36c6ee0d7736f.jpg|https://media-resize.immowebstatic.be/classifieds/47f3210d-c411-496d-b864-3c9bcbb7809b/736x736/f674db2a023bece3a5ad873158237b6c.jpg",
     "url": "https://www.immoweb.be/en/classified/22027666"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     4.4369775,
-     51.1757881
-    ]
-   },
-   "properties": {
-    "id": 22013901,
-    "title": "Modern appartement met twee slaapkamers",
-    "subtype": "APARTMENT",
-    "street": "Jozef Hermanslei 1 box 3",
-    "postal_code": "2640",
-    "locality": "Mortsel",
-    "place": "",
-    "floor": 0,
-    "bedrooms": 2,
-    "surface_m2": 83,
-    "rent_eur": 1100,
-    "costs_eur": 85,
-    "total_eur": 1185,
-    "eur_per_m2": 13.3,
-    "agency": "Vince Vastgoed",
-    "flag": null,
-    "updated": "2026-12-23T19:43:21.137Z",
-    "image": "https://media-resize.immowebstatic.be/classifieds/d1688823-1e49-4205-b1a0-8d0f2120870f/100x100/81d41e32caa07c585816296d8cb6cd4b.jpg",
-    "image_large": "https://media-resize.immowebstatic.be/classifieds/d1688823-1e49-4205-b1a0-8d0f2120870f/736x736/81d41e32caa07c585816296d8cb6cd4b.jpg",
-    "photos": "https://media-resize.immowebstatic.be/classifieds/d1688823-1e49-4205-b1a0-8d0f2120870f/736x736/81d41e32caa07c585816296d8cb6cd4b.jpg|https://media-resize.immowebstatic.be/classifieds/d1688823-1e49-4205-b1a0-8d0f2120870f/736x736/bd0fe394b2f7c2d5ece29e1ecac7d40e.jpg|https://media-resize.immowebstatic.be/classifieds/d1688823-1e49-4205-b1a0-8d0f2120870f/736x736/9b7ac6dbcd32f642481fc13cd9214d98.jpg|https://media-resize.immowebstatic.be/classifieds/d1688823-1e49-4205-b1a0-8d0f2120870f/736x736/cd9d24c65e7fe3c88d1d28a1ef36931f.jpg",
-    "url": "https://www.immoweb.be/en/classified/22013901"
    }
   },
   {
