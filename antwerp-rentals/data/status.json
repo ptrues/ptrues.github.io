@@ -1,9 +1,9 @@
 {
  "fetched_at": "2026-12-30T11:34:28Z",
- "checked_at": "2026-12-30T11:34:28Z",
+ "checked_at": "2026-12-31T11:57:58Z",
  "total_items": 165,
  "unique": 161,
- "complete": true,
- "error": null,
+ "complete": false,
+ "error": "Immoweb refused page 1 repeatedly",
  "within_800m": 122
 }
